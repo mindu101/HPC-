@@ -1,2 +1,7 @@
 .vscode/
 *.dSYM/
+/.hpc-password
+# 忽略所有无后缀文件
+*
+!*.*
+!*/
