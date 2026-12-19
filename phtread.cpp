@@ -12,7 +12,7 @@ const int T=100;//10,50,100
 // const int N=64;//64,257,1024
 // const int M=96;//96,389,1536
 // const int T=10;//10,50,100
-const int Num_thread=4;
+const int Num_thread=10;
 const float ax=0.2;
 const float ay=0.2;
 int ids[Num_thread];
@@ -126,18 +126,25 @@ int main()
 
 
 
-    double Time;
+    double Time,Time1;
     Time = (end.tv_sec - start.tv_sec) * 1e6;
 	Time = (Time + end.tv_usec - start.tv_usec) * 1e-6;
     std::cout<<"基准"<<std::endl;
     std::cout<<Time<<std::endl;
-    Time = (pend.tv_sec - pstart.tv_sec) * 1e6;
-	Time = (Time + pend.tv_usec - pstart.tv_usec) * 1e-6;
-    std::cout<<Time<<std::endl;
+    Time1 = (pend.tv_sec - pstart.tv_sec) * 1e6;
+	Time1 = (Time1 + pend.tv_usec - pstart.tv_usec) * 1e-6;
+    std::cout<<Time1<<std::endl;
     std::cout<<ver<<std::endl;
-    //第三组
+    std::cout<<Time/Time1;
+    //第三组mac
     // 0.839225
     // 0.23039
     // 加速比3.65，四个线程的测试，并行效率91%
+// 基准linux
+// 0.094992
+// 0.025355
+// 0
+// 3.74648%   
+
 
 }

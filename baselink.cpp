@@ -2,15 +2,15 @@
 #include <iostream>
 #include <sys/time.h>
 #include <utility>
-// const int N=1024;//64,257,1024
-// const int M=1536;//96,389,1536
-// const int T=100;//10,50,100
+const int N=1024;//64,257,1024
+const int M=1536;//96,389,1536
+const int T=100;//10,50,100
 // const int N=257;//64,257,1024
 // const int M=389;//96,389,1536
 // const int T=50;//10,50,100
-const int N=64;//64,257,1024
-const int M=96;//96,389,1536
-const int T=10;//10,50,100
+// const int N=64;//64,257,1024
+// const int M=96;//96,389,1536
+// const int T=10;//10,50,100
 const float ax=0.2;
 const float ay=0.2;
 int main()
