@@ -12,7 +12,7 @@ const int T=100;//10,50,100
 // const int N=64;//64,257,1024
 // const int M=96;//96,389,1536
 // const int T=10;//10,50,100
-const int Num_thread=10;
+const int Num_thread=4;
 const float ax=0.2;
 const float ay=0.2;
 int ids[Num_thread];
@@ -140,11 +140,6 @@ int main()
     // 0.839225
     // 0.23039
     // 加速比3.65，四个线程的测试，并行效率91%
-// 基准linux
-// 0.094992
-// 0.025355
-// 0
-// 3.74648%   
 
 
 }
