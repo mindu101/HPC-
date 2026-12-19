@@ -12,7 +12,7 @@ const int T=100;//10,50,100
 // const int N=64;//64,257,1024
 // const int M=96;//96,389,1536
 // const int T=10;//10,50,100
-const int Num_thread=10;
+const int Num_thread=4;
 const float ax=0.2;
 const float ay=0.2;
 int ids[Num_thread];
@@ -41,7 +41,7 @@ void *solve(void * arg)
 int main()
 {
     //初始化
-    for(int i=0;i<=9;i++)
+    for(int i=0;i<=Num_thread-1;i++)
     {
         ids[i]=i+1;
     }
@@ -135,8 +135,9 @@ int main()
 	Time = (Time + pend.tv_usec - pstart.tv_usec) * 1e-6;
     std::cout<<Time<<std::endl;
     std::cout<<ver<<std::endl;
-    //第一组0.000310
-    //第二组0.030101
-    //第三组0.838292
+    //第三组
+    // 0.839225
+    // 0.23039
+    // 加速比3.65，四个线程的测试，并行效率91%
 
 }
