@@ -171,6 +171,38 @@ int main(int argc,char ** argv)
     std::cout<<Time<<std::endl;
     std::cout<<Time/(ed-begin);
     
+// HPC_NP=2 ./remote-run.sh MPI.cpp
+// HPC_NP=4 ./remote-run.sh MPI.cpp
+// HPC_NP=8 ./remote-run.sh MPI.cpp
+// HPC_NP=16 ./remote-run.sh MPI.cpp
 
 
+// 0.0464779
+// 0
+// 0.096704
+// 2.08064%  
+
+
+// 0.0534135
+// 0
+// 0.098241
+// 1.83926
+
+
+// 0.0300094
+// 0
+// 0.097239
+// 3.24028
+
+
+// 0.0148162
+// 0
+// 0.098436
+// 6.64379
+
+
+// 0.0154853
+// 0
+// 0.103012
+// 6.65223% 
 }
